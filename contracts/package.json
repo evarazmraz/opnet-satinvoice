@@ -1,0 +1,16 @@
+{
+  "name": "opnet-satinvoice-contract",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "asc src/index.ts --config asconfig.json --target release"
+  },
+  "dependencies": {
+    "@btc-vision/as-bignum": "latest",
+    "@btc-vision/btc-runtime": "latest"
+  },
+  "devDependencies": {
+    "@btc-vision/assemblyscript": "^0.29.2",
+    "@btc-vision/opnet-transform": "^0.1.12"
+  }
+}

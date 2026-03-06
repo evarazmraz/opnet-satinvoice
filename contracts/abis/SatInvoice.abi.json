@@ -1,0 +1,118 @@
+{
+    "functions": [
+        {
+            "name": "getStats",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "totalInvoices",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "openInvoices",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "paidMilestones",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "disputedMilestones",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "tvlSats",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getInvoicesCount",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "count",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getInvoice",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "issuer",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "counterparty",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "totalAmount",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "status",
+                    "type": "UINT8"
+                },
+                {
+                    "name": "createdAt",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "paidMilestones",
+                    "type": "UINT8"
+                },
+                {
+                    "name": "milestones",
+                    "type": "UINT8"
+                }
+            ]
+        },
+        {
+            "name": "createInvoice",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "counterparty",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "totalAmount",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "milestones",
+                    "type": "UINT8"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "invoiceId",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "releaseInvoice",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": []
+        }
+    ],
+    "events": []
+}
